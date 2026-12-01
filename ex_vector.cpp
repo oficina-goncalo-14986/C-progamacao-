@@ -23,6 +23,7 @@ using namespace std;
         }
 
           cout << "A soma = " << sum << '\n';
+          
 
     return 0;
     }
