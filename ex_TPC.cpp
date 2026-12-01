@@ -21,7 +21,7 @@ int main() {
     } while (num != 0);
 
     for (int j = 0; j < i; j++) {
-        soma +=   nums[j];
+        soma +=  nums[j];
     }
 
     cout << "O resultado da soma é =  " << soma << endl;
