@@ -22,6 +22,10 @@ int main() {
         resultado *= num;
    }
 
+   if (numero == 0) {
+     resultado = 0; 
+   }
+
     cout << "Multiplicacao de todos os numeros de 0 a " << numero << " é = " << resultado  << endl;
    
 
