@@ -19,7 +19,7 @@ Sair/Fechar Programa
 
 using namespace std;
 
-list<int> pedidos;
+list<string> pedidos;
 
 void menu_pedidos ( ) {
     
@@ -41,19 +41,19 @@ void menu_pedidos ( ) {
 
     switch (prato_escolhido) {
         case 1:
-            pedidos.push_front(Prato_A);
+            pedidos.push_back(Prato_A);
             cout << "O seu pedido entrou em espera.\n";
             break;
         case 2:
-            pedidos.push_front(Prato_B);
+            pedidos.push_back(Prato_B);
             cout << "O seu pedido entrou em espera.\n";
             break;
         case 3:
-            pedidos.push_front(Prato_C);
+            pedidos.push_back(Prato_C);
             cout << "O seu pedido entrou em espera.\n";
             break;
         case 4:
-            pedidos.push_front(Prato_D);
+            pedidos.push_back(Prato_D);
             cout << "O seu pedido entrou em espera.\n";
             break;
         case 5:
@@ -87,7 +87,7 @@ void menu_rest (){
                 
                 break;
             case 3: 
-                cout << pedidos();
+                
                 break;
             default: 
                 cout << "Opcao Invalida\n"; 
