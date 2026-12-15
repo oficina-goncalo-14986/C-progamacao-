@@ -42,7 +42,7 @@ int listas (int n1, int n2) {
         cout << " ";
     }
 
-    cout << "A soma dos números intermitentes é  ";
+    cout << "\nA soma dos números intermitentes é  ";
     
     return soma;
 }
